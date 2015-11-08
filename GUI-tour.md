@@ -2,7 +2,7 @@
 ##Interface Tour
 The main window primarily consists of three views:  the preview, the palette, and the pipeline views.
 
-![GRIP views](https://cloud.githubusercontent.com/assets/3857381/11023110/ad713db2-863d-11e5-8f47-a277ff9276e3.jpg=100x20)
+![GRIP views](https://cloud.githubusercontent.com/assets/3857381/11023110/ad713db2-863d-11e5-8f47-a277ff9276e3.jpg)
 
 ##Pipeline View
 The most important of the three views is the pipeline view.  The pipeline view shows you a diagram of all of the steps, sockets, and connections in your pipeline.
