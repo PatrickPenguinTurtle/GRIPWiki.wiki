@@ -35,5 +35,5 @@ We believe you should never have to trade adequate performance for ease of use!
 
 
 
-If you have any suggestions to help us in these goals, you can contact us by gitter (https://gitter.im/WPIRoboticsProjects/GRIP) 
+If you have any suggestions to help us in these goals, you can contact us by gitter <https://gitter.im/WPIRoboticsProjects/GRIP>
 
