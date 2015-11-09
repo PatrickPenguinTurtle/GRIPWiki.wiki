@@ -11,9 +11,9 @@ The most important of the three views is the pipeline view.  The pipeline view s
 
 * Connections:
 
-Connections are created between sockets by clicking on one socket and dragging to a different one. Connections can be deleted by clicking on one of the sockets the connection is attached to. 
+  Connections are created between sockets by clicking on one socket and dragging to a different one. Connections can be deleted by clicking on one of the sockets the connection is attached to. 
 
-![Connections](https://cloud.githubusercontent.com/assets/3857381/11023295/d91e1caa-8642-11e5-9316-2a9339331994.jpg)
+  ![Connections](https://cloud.githubusercontent.com/assets/3857381/11023295/d91e1caa-8642-11e5-9316-2a9339331994.jpg)
 
 * Preview button:
 
