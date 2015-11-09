@@ -17,14 +17,14 @@ Connections are created between sockets by clicking on one socket and dragging t
 
 * Preview button:
 
-Preview buttons look like this:
+  Preview buttons look like this:
 ![Preview button](https://cloud.githubusercontent.com/assets/3857381/11023298/e5243a5c-8642-11e5-9307-167f0bc40878.jpg)
 
-The preview button toggles a view of the image at that step in the pipeline.  For example, a simple image filter like a Gaussian blur would have a preview that displays the result after the image is passed through the Gaussian blur filter.  This preview is not actually passed along the pipeline, it’s just there to help you figure out what is going on at that point in the pipeline. 
+  The preview button toggles a view of the image at that step in the pipeline.  For example, a simple image filter like a Gaussian blur would have a preview that displays the result after the image is passed through the Gaussian blur filter.  This preview is not actually passed along the pipeline, it’s just there to help you figure out what is going on at that point in the pipeline. 
 
 * Other inputs:
 
-For sockets not associated with a connection, you can enter input manually.
+  For sockets not associated with a connection, you can enter input manually.
 
 
 ***
