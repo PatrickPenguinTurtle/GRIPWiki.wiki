@@ -4,6 +4,13 @@ The main window primarily consists of three views:  the preview, the palette, an
 
 ![GRIP views](https://cloud.githubusercontent.com/assets/3857381/11023110/ad713db2-863d-11e5-8f47-a277ff9276e3.jpg)
 
+##Palette
+
+This is where you can search for operations to add to your pipeline. You can add a new step to your pipeline by clicking on an operation in the palette.
+
+![1](https://cloud.githubusercontent.com/assets/3964980/11086684/a65c5eea-8821-11e5-8d3a-8eae4348f06b.png)
+
+
 ***
 
 ##Pipeline
@@ -56,11 +63,3 @@ This is where you can see the previews of certain outputs.  Click the preview bu
 If you change the inputs of a step (such as by moving a slider), you can see the results change in real-time..
 
 ![2](https://cloud.githubusercontent.com/assets/3964980/11086685/a665e870-8821-11e5-9660-f2f47d01a29c.png)
-
-***
-
-##Palette
-
-This is where you can search for operations to add to your pipeline. You can add a new step to your pipeline by clicking on an operation in the palette.
-
-![1](https://cloud.githubusercontent.com/assets/3964980/11086684/a65c5eea-8821-11e5-8d3a-8eae4348f06b.png)
