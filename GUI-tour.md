@@ -13,7 +13,15 @@ The most important of the three views is the pipeline.  The pipeline shows you a
 
 A step is an instance of a computer vision operation in a pipeline.  A step can do an operation such as Gaussian blur, threshold, or detect lines.
 
-Steps have inputs on the left and output on the right.  Inputs and outputs include both Mats (OpenCV images) and other parameters such as blur radius and threshold values.
+Steps have inputs on the left and output on the right.  Inputs and outputs include both Mats (images) and other parameters such as blur radius and threshold values.
+
+![io](https://cloud.githubusercontent.com/assets/3964980/11086827/e536ebb6-8822-11e5-9fd3-d51324d131b7.png)
+
+You can remove a step or change its position in the pipeline using the small buttons 
+
+![dr](https://cloud.githubusercontent.com/assets/3964980/11086876/5b2a9dd6-8823-11e5-8323-7161f60ea53b.png)
+
+
 
 ###Socket Controls
 
@@ -44,6 +52,8 @@ The preview button toggles a view of the image at that step in the pipeline.  Fo
 
 This is where you can see the previews of certain outputs.  Click the preview button ![Preview button](https://cloud.githubusercontent.com/assets/3857381/11023298/e5243a5c-8642-11e5-9307-167f0bc40878.jpg)
  next to an output to make it show up in the preview pane.
+
+If you change the inputs of a step (such as by moving a slider), you can see the results change in real-time..
 
 ![2](https://cloud.githubusercontent.com/assets/3964980/11086685/a665e870-8821-11e5-9660-f2f47d01a29c.png)
 
