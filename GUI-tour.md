@@ -9,38 +9,48 @@ The main window primarily consists of three views:  the preview, the palette, an
 ##Pipeline
 The most important of the three views is the pipeline.  The pipeline shows you a diagram of all of the steps, sockets, and connections in your pipeline.
 
-* Connections:
+###Steps
 
-  Connections are created between sockets by clicking on one socket and dragging to a different one. Connections can be deleted by clicking on one of the sockets the connection is attached to. 
+A step is an instance of a computer vision operation in a pipeline.  A step can do an operation such as Gaussian blur, threshold, or detect lines.
 
-  ![Connections](https://cloud.githubusercontent.com/assets/3857381/11023295/d91e1caa-8642-11e5-9316-2a9339331994.jpg)
+Steps have inputs on the left and output on the right.  Inputs and outputs include both Mats (OpenCV images) and other parameters such as blur radius and threshold values.
 
-* Preview button:
+###Socket Controls
+
+Most inputs can be set with some sort of control.  As an example, the "Blur" operation has a slider for changing the blur radius.
+
+![input](https://cloud.githubusercontent.com/assets/3964980/11086533/17597ff8-8820-11e5-8ee9-8926edc76c52.gif)
+
+###Connections
+
+Inputs such as images are often passed into a step from the output of a previous step.
+
+You can make a connection between two steps by clicking and dragging sockets (as shown below).  It can be deleted by clicking either of the sockets.
+
+![connection](https://cloud.githubusercontent.com/assets/3964980/11086219/e493e3ae-881c-11e5-9df2-685ffb9243f2.gif)
+
+
+###Preview Buttons
 
   Preview buttons look like this:
 ![Preview button](https://cloud.githubusercontent.com/assets/3857381/11023298/e5243a5c-8642-11e5-9307-167f0bc40878.jpg)
 
-  The preview button toggles a view of the image at that step in the pipeline.  For example, a simple image filter like a Gaussian blur would have a preview that displays the result after the image is passed through the Gaussian blur filter.  This preview is not actually passed along the pipeline, it’s just there to help you figure out what is going on at that point in the pipeline. 
-
-* Other inputs:
-
-  For sockets not associated with a connection, you can enter input manually.
+The preview button toggles a view of the image at that step in the pipeline.  For example, a simple image filter like a Gaussian blur would have a preview that displays the result after the image is passed through the Gaussian blur filter.  You can use the preview to see what the data looks like after each step to help debug your algorithm.
 
 
 ***
 
 ##Preview
 
-![previewview](https://cloud.githubusercontent.com/assets/3857381/11023105/96344086-863d-11e5-8d1d-ee3e1e5a15bd.jpg)
+This is where you can see the previews of certain outputs.  Click the preview button ![Preview button](https://cloud.githubusercontent.com/assets/3857381/11023298/e5243a5c-8642-11e5-9307-167f0bc40878.jpg)
+ next to an output to make it show up in the preview pane.
 
-The preview pane is where you can see the previews of a step that you gave toggled from pressing its button. 
-
-
+![2](https://cloud.githubusercontent.com/assets/3964980/11086685/a665e870-8821-11e5-9660-f2f47d01a29c.png)
 
 ***
 
 ##Palette
 
-![paletteview](https://cloud.githubusercontent.com/assets/3857381/11023099/793f5362-863d-11e5-9dd7-91ede8a6e828.jpg)
+This is where you can search for operations to add to your pipeline. You can add a new step to your pipeline by clicking on an operation in the palette.
 
-The palette is where you can find operations to add to your pipeline. You can add a new step to your pipeline by clicking on an operation in the palette
+![1](https://cloud.githubusercontent.com/assets/3964980/11086684/a65c5eea-8821-11e5-8d3a-8eae4348f06b.png)
