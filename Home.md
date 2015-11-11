@@ -2,7 +2,7 @@ Welcome to the GRIP wiki!
 	 	 	
 ## What is GRIP?
 
-GRIP (the Graphically Represented Image Processing engine) is a program for rapidly prototyping and deploying computer vision algorithms, primarily for robotics applications.  **It is currently in a very early state of development**.
+GRIP (the Graphically Represented Image Processing engine) is a program for rapidly prototyping and deploying computer vision algorithms, primarily for robotics applications.  It is currently in an early state of development.
 
 
 
