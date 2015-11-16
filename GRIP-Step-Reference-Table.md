@@ -52,7 +52,7 @@
             <tr><td>Sobel </td><td><a href="http://docs.opencv.org/3.0.0/d4/d86/group__imgproc__filter.html#gacea54f142e81b6758cb6f375ce782c8d">cv::Sobel</a> </td><td> </td></tr>
             <tr><td>subtract </td><td><a href="http://docs.opencv.org/3.0.0/d2/de8/group__core__array.html#gaa0f00d98b4b5edeaeb7b8333b2de353b">cv::subtract</a> </td><td>Calculates the per-element difference between two images (opencv mat objects). Output is an image where each element represents the value resulting when that element of the second image is subtracted from the first. In the case of multi-channel images, each channel is processed independently.</td></tr>
             <tr><td>threshold </td><td><a href="http://docs.opencv.org/3.0.0/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57">cv::threshold</a> </td><td>This step provides a single method for accessing a variety of threshold functions.</td></tr>
-            <tr><td>*************************</td><td>More to come!</td><td>*********************************************</td></tr>
+            <tr><td>*************************</td><td>More to come!</td><td>*******************************************</td></tr>
             </table>
       </section>
   </body>
