@@ -1,4 +1,4 @@
-Here's an easy example to help get you started!
+Here's an easy example usecase to help get you started!
 
 ![](http://s3.amazonaws.com/screensteps_live/images/Wpilib/463566/2/rendered/f272eb89-5b19-4c0c-9135-f42dc0b0fa78.png?AWSAccessKeyId=AKIAJRW37ULKKSXWY73Q&Expires=1447789772&Signature=E14pcGy8UcAKXML6ghSLOF5PMGI%3D)
 
