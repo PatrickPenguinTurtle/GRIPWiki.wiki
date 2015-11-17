@@ -4,7 +4,7 @@
    </head>
   <body>
       <header>
-        <h1>GRIP Step Reference Table</h1>
+        <h1>Operation Reference Table</h1>
       </header>
       <div>Here you can find a table containing all the step types currently included in GRIP, including the file location within the project where they are defined, and a link to any relevant OpenCV documentation. A "y" in the "Generated?" column indicates the defining java file was automatically generated from the relevant OpenCV function.</div>
       <section>
