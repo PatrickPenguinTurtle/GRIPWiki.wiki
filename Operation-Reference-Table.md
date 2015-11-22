@@ -6,7 +6,7 @@
       <header>
         <h1>Operation Reference Table</h1>
       </header>
-      <div>Here you can find a table containing all the step types currently included in GRIP, including the file location within the project where they are defined, and a link to any relevant OpenCV documentation.</div>
+      <div>Here you can find a table containing all the step types currently included in GRIP, including the file location within the project where they are defined, and a link to any relevant OpenCV documentation. An entry under the  "Generated from" column denotes the source code responsible for that step was computer generated from the given OpenCV function.</div>
       <section>
             <table>
             <tr><th>Step Name:</th><th>Generated from (if applicable):</th><th>Description: </th></tr>
