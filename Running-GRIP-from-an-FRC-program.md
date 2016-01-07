@@ -17,14 +17,15 @@ If your robot program is written in C++, you still must have the JRE (Java Runti
 
     class MyRobot : public SampleRobot {
 
-        // Change this to the filename of your project
-        std::string const project = "/home/lvuser/myproject.grip";
+        const char * const JAVA = "/usr/local/frc/JRE/bin/java";
+        const char * const GRIP_JAR = "/home/lvuser/grip.jar";
+        const char * const GRIP_PROJECT = "/home/lvuser/myproject.grip";
 
         std::shared_ptr<NetworkTable> grip = NetworkTable::GetTable("grip");
 
     public:
         Robot() {
-            if (execl("/usr/local/frc/JRE/bin/java", "-jar", "/home/lvuser/grip.jar", project, NULL) == -1) {
+            if (execl(JAVA, "-jar", GRIP_JAR, project, nullptr) == -1) {
                 wpi_setErrnoErrorWithContext("Failed to run GRIP");
             }
         }
