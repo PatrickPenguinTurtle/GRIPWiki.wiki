@@ -22,7 +22,7 @@ class MyRobot : public SampleRobot {
     const char * const GRIP_JAR = "/home/lvuser/grip.jar";
     const char * const GRIP_PROJECT = "/home/lvuser/myproject.grip";
 
-std::shared_ptr<NetworkTable> grip = NetworkTable::GetTable("grip");
+    std::shared_ptr<NetworkTable> grip = NetworkTable::GetTable("grip");
 
 public:
     Robot() {
