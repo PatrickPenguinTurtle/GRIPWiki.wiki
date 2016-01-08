@@ -30,6 +30,9 @@ public:
             wpi_setErrnoErrorWithContext("Failed to run GRIP");
         }
     }
+
+    ...
+}
 ```
 To get published values from GRIP, you can simply use NetworkTables
 
