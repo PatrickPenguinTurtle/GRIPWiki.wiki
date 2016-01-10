@@ -12,5 +12,7 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
 6) Add a new Gradle configuration, and give it a name.
 7) Click on the ellipsis to the right of the `Gradle project:` text field and select `ui`.
 8) Type `:ui:run` into the `Tasks:` text box.
+9) The run configuration should look like this.
+![IntelliJ Gradle UI Run Settings](https://cloud.githubusercontent.com/assets/6558271/12219969/68aff99c-b717-11e5-8212-055991a12d00.png)
 
 You are done setting up the development environment and can start developing.
