@@ -1,5 +1,7 @@
+If you're interested in contributing to the development of GRIP, check out these instructions on getting the tools set up.
+
 ## Pre-requisites
-- The Java8 JDK is needed to build and run this.  
+- The Java8 JDK is needed to build this.  
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 - IntelliJ IDEA is used to develop this, though it is not required
 
