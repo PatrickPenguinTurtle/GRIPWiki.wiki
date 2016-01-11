@@ -28,7 +28,7 @@ class MyRobot : public SampleRobot {
 
 public:
     Robot() {
-        if (execl(JAVA, "-jar", GRIP_JAR, project, nullptr) == -1) {
+        if (execl(JAVA, "-jar", GRIP_JAR, GRIP_PROJECT, nullptr) == -1) {
             wpi_setErrnoErrorWithContext("Failed to run GRIP");
         }
     }
