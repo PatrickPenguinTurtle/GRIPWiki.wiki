@@ -19,3 +19,8 @@ If you're interested in contributing to the development of GRIP, check out these
 ![IntelliJ Gradle UI Run Settings](https://cloud.githubusercontent.com/assets/6558271/12219969/68aff99c-b717-11e5-8212-055991a12d00.png)
 
 You are done setting up the development environment and can start developing.
+
+## Common Problems
+### UnsatisfiedLinkError
+
+The opencv library for linux requires gcc version 4.8 or higher in order for `GOMP_4.0` to be present. Check the version of gcc you have installed using gcc -v and update if necessary. 
