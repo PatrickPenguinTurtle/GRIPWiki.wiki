@@ -4,7 +4,7 @@ If you're interested in contributing to the development of GRIP, check out these
 - The JDK 8 is needed to build this
   - If you have problems with the setup make sure you have the newest version of the JDK
      http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-- IntelliJ IDEA is used to develop this, though it is not required
+- Use of the [IntelliJ IDEA](https://www.jetbrains.com/idea/) IDE, although not required, is highly recomended as it has been used by all primary developers. We know the most about it so can support you the best if you have problems with setup.
 
 ## Setting up the GRIP source with IntelliJ
 1. Select either `Import Project` or `New > Project From Existing Sources...` and select the folder with the GRIP source.
