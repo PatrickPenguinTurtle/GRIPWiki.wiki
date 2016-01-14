@@ -27,7 +27,7 @@ class MyRobot : public SampleRobot {
     std::shared_ptr<NetworkTable> grip = NetworkTable::GetTable("grip");
 
 public:
-    Robot() {
+    MyRobot() {
         if (execl(JAVA, "-jar", GRIP_JAR, GRIP_PROJECT, nullptr) == -1) {
             wpi_setErrnoErrorWithContext("Failed to run GRIP");
         }
