@@ -1,6 +1,6 @@
 To use GRIP as part of an FRC robot project, it may be convenient to automatically run it as a subprocess of your FRCUserProgram. This can be done in a couple lines of language-dependent code.
 
-First, make sure you've deployed the project to the roboRIO (Tools > Deploy), then add this code to your robot project.
+First, make sure you've [deployed the project to the roboRIO](https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Deploy-to-the-Robot), then add this code to your robot project.
 
 # Java
 
