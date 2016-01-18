@@ -2,6 +2,11 @@ To use GRIP as part of an FRC robot project, it may be convenient to automatical
 
 First, make sure you've [deployed the project to the roboRIO](https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Deploy-to-the-Robot), then add this code to your robot project.
 
+**Note:** These examples assume you have a Publish Contours step in your pipeline that publishes areas to a subtable called "targets", as shown below.  You can adjust the examples based on what you're actually publishing.
+
+![publish](https://cloud.githubusercontent.com/assets/3964980/12401274/631504f4-bdf3-11e5-85e1-032e47675dae.png)
+
+
 # Java
 
 ```java
@@ -30,7 +35,7 @@ public class MyRobot extends IterativeRobot {
 	@Override
 	public void autonomousPeriodic() {
 		/* Get published values from GRIP using NetworkTables */
-		for (double area : grip.getNumberArray("myContoursReport/area", new double[0])) {
+		for (double area : grip.getNumberArray("targets/area", new double[0])) {
 			System.out.println("Got contour with area=" + area);
 		}
 	}
@@ -66,7 +71,7 @@ public:
 
 	void AutonomousPeriodic() override {
 		/* Get published values from GRIP using NetworkTables */
-		auto areas = grip->GetNumberArray("myContoursReport/area", llvm::ArrayRef<double>());
+		auto areas = grip->GetNumberArray("targets/area", llvm::ArrayRef<double>());
 
 		for (auto area : areas) {
 			std::cout << "Got contour with area=" << area << std::endl;
