@@ -30,7 +30,7 @@ public class MyRobot extends IterativeRobot {
 	@Override
 	public void autonomousPeriodic() {
 		/* Get published values from GRIP using NetworkTables */
-		for (double area : grip.getNumberArray("myContoursReport/area")) {
+		for (double area : grip.getNumberArray("myContoursReport/area", new double[0])) {
 			System.out.println("Got contour with area=" + area);
 		}
 	}
