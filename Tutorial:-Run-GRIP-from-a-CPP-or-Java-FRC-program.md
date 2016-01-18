@@ -31,9 +31,6 @@ class MyRobot: public IterativeRobot {
 			"/home/lvuser/project.grip", NULL };
 
 public:
-	MyRobot() {
-	}
-
 	void RobotInit() override {
 		/* Run GRIP in a new process */
 		if (fork() == 0) {
