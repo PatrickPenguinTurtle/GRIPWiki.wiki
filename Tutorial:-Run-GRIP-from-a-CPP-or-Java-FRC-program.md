@@ -1,4 +1,4 @@
-To use GRIP as part of an FRC robot project, it may be convenient to automatically run it as a subprocess of your FRCUserProgram. This can be done in a couple lines of language-dependent code.
+To use GRIP as part of an FRC robot project, it may be convenient to automatically run it as a subprocess of your FRCUserProgram. This can be done in a couple lines of language-dependent code.  Then, you can use NetworkTables to retrieve values published from GRIP.
 
 First, make sure you've [deployed the project to the roboRIO](https://github.com/WPIRoboticsProjects/GRIP/wiki/Tutorial:-Deploy-to-the-Robot), then add this code to your robot project.
 
@@ -40,8 +40,6 @@ public class MyRobot extends IterativeRobot {
 # C++
 
 If your robot program is written in C++, you still must have the JRE (Java Runtime Environment) installed on the roboRIO to run GRIP. If you haven't done this yet, see the [ScreenSteps instructions](http://wpilib.screenstepslive.com/s/4485/m/13809/l/288822-installing-java-8-on-the-roborio-using-the-frc-roborio-java-installer-java-only).
-
-You can start GRIP from C++ using a standard [fork-exec](https://en.wikipedia.org/wiki/Fork%E2%80%93exec) call, and NetworkTables can be used to retrive outputs from GRIP.
 
 ```cpp
 #include <unistd.h>
