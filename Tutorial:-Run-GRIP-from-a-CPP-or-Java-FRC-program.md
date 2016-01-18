@@ -14,39 +14,44 @@ Runtime.getRuntime().exec(new String[]{"/usr/local/frc/JRE/bin/java", "-jar", "g
 
 If your robot program is written in C++, you still must have the JRE (Java Runtime Environment) installed on the roboRIO to run GRIP. If you haven't done this yet, see the [ScreenSteps instructions](http://wpilib.screenstepslive.com/s/4485/m/13809/l/288822-installing-java-8-on-the-roborio-using-the-frc-roborio-java-installer-java-only).
 
+You can start GRIP from C++ using a standard [fork-exec](https://en.wikipedia.org/wiki/Fork%E2%80%93exec) call, and NetworkTables can be used to retrive outputs from GRIP.
+
 ```cpp
-#include "WPILib.h"
 #include <unistd.h>
+#include <stdio.h>
 
-class MyRobot : public SampleRobot {
+#include "WPILib.h"
 
-    const char * const JAVA = "/usr/local/frc/JRE/bin/java";
-    const char * const GRIP_JAR = "/home/lvuser/grip.jar";
-    const char * const GRIP_PROJECT = "/home/lvuser/myproject.grip";
+static auto grip = NetworkTable::GetTable("grip");
 
-    std::shared_ptr<NetworkTable> grip = NetworkTable::GetTable("grip");
+class MyRobot: public IterativeRobot {
+
+	const char *JAVA = "/usr/local/frc/JRE/bin/java";
+	char *GRIP_ARGS[5] = { "java", "-jar", "/home/lvuser/grip.jar",
+			"/home/lvuser/project.grip", NULL };
 
 public:
-    MyRobot() {
-        if (execl(JAVA, "-jar", GRIP_JAR, GRIP_PROJECT, nullptr) == -1) {
-            wpi_setErrnoErrorWithContext("Failed to run GRIP");
-        }
-    }
+	MyRobot() {
+	}
 
-    ...
-}
-```
-To get published values from GRIP, you can simply use NetworkTables
+	void RobotInit() override {
+		/* Run GRIP in a new process */
+		if (fork() == 0) {
+			if (execv(JAVA, GRIP_ARGS) == -1) {
+				perror("Error running GRIP");
+			}
+		}
+	}
 
-```cpp
-void MySampleRobotFunction() {
-    auto areas = grip->GetNumberArray("myContoursReport/area", llvm::ArrayRef<double>()),
-         xs    = grip->GetNumberArray("myContoursReport/x",    llvm::ArrayRef<double>()),
-         ys    = grip->GetNumberArray("myContoursReport/y",    llvm::ArrayRef<double>());
-        
-    for (int i = 0; i < areas.size(); i++) {
-        double area = areas[i], x = xs[i], y = ys[i];
-        std::cout << "Got contour: area=" << area << ", x=" << x << ", y=" << y << std::endl;
-    }
-}
+	void AutonomousPeriodic() override {
+		/* Get published values from GRIP using NetworkTables */
+		auto areas = grip->GetNumberArray("myContoursReport/area", llvm::ArrayRef<double>());
+
+		for (auto area : areas) {
+			std::cout << "Got contour with area=" << area << std::endl;
+		}
+	}
+};
+
+START_ROBOT_CLASS(MyRobot)
 ```
