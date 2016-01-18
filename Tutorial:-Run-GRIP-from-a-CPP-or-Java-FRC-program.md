@@ -22,7 +22,7 @@ You can start GRIP from C++ using a standard [fork-exec](https://en.wikipedia.or
 
 #include "WPILib.h"
 
-static auto grip = NetworkTable::GetTable("grip");
+auto grip = NetworkTable::GetTable("grip");
 
 class MyRobot: public IterativeRobot {
 
