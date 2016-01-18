@@ -5,12 +5,36 @@ First, make sure you've [deployed the project to the roboRIO](https://github.com
 # Java
 
 ```java
-Runtime.getRuntime().exec(new String[]{"/usr/local/frc/JRE/bin/java", "-jar",
-                                       "/home/lvuser/grip.jar",
-                                       "/home/lvuser/project.grip"});
-```
+import java.io.IOException;
+import edu.wpi.first.wpilibj.IterativeRobot;
+import edu.wpi.first.wpilibj.networktables.NetworkTable;
 
----
+public class MyRobot extends IterativeRobot {
+
+	private final static String[] GRIP_ARGS = new String[] { "/usr/local/frc/JRE/bin/java", "-jar",
+			"/home/lvuser/grip.jar", "/home/lvuser/project.grip" };
+
+	private final NetworkTable grip = NetworkTable.getTable("grip");
+
+	@Override
+	public void robotInit() {
+		/* Run GRIP in a new process */
+		try {
+			Runtime.getRuntime().exec(GRIP_ARGS);
+		} catch (IOException e) {
+			e.printStackTrace();
+		}
+	}
+
+	@Override
+	public void autonomousPeriodic() {
+		/* Get published values from GRIP using NetworkTables */
+		for (double area : grip.getNumberArray("myContoursReport/area")) {
+			System.out.println("Got contour with area=" + area);
+		}
+	}
+}
+```
 
 # C++
 
@@ -21,7 +45,6 @@ You can start GRIP from C++ using a standard [fork-exec](https://en.wikipedia.or
 ```cpp
 #include <unistd.h>
 #include <stdio.h>
-
 #include "WPILib.h"
 
 auto grip = NetworkTable::GetTable("grip");
