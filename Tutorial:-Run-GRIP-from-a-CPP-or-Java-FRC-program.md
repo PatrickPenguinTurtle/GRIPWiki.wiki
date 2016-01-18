@@ -5,7 +5,9 @@ First, make sure you've [deployed the project to the roboRIO](https://github.com
 # Java
 
 ```java
-Runtime.getRuntime().exec(new String[]{"/usr/local/frc/JRE/bin/java", "-jar", "grip.jar", filename});
+Runtime.getRuntime().exec(new String[]{"/usr/local/frc/JRE/bin/java", "-jar",
+                                       "/home/lvuser/grip.jar",
+                                       "/home/lvuser/project.grip"});
 ```
 
 ---
