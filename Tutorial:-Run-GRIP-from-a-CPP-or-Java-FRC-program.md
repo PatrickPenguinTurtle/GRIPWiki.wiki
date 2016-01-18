@@ -78,3 +78,7 @@ public:
 
 START_ROBOT_CLASS(MyRobot)
 ```
+
+## LabVIEW
+
+GRIP communicates through NetworkTables, so it should be possible for it to work with LabVIEW-based robot programs.  If you can get this to work, [let us know](https://gitter.im/WPIRoboticsProjects/GRIP?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) so we can update the documentation!
