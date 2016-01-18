@@ -11,8 +11,9 @@ import edu.wpi.first.wpilibj.networktables.NetworkTable;
 
 public class MyRobot extends IterativeRobot {
 
-	private final static String[] GRIP_ARGS = new String[] { "/usr/local/frc/JRE/bin/java", "-jar",
-			"/home/lvuser/grip.jar", "/home/lvuser/project.grip" };
+	private final static String[] GRIP_ARGS = new String[] {
+		"/usr/local/frc/JRE/bin/java", "-jar",
+		"/home/lvuser/grip.jar", "/home/lvuser/project.grip" };
 
 	private final NetworkTable grip = NetworkTable.getTable("grip");
 
