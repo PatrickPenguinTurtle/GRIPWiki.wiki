@@ -1,14 +1,33 @@
-# Benefits
 You can deploy GRIP to a roboRIO, where it will run in headless mode.  The advantage over using your driver station to run GRIP in competition is that you don't need to send camera data over the wireless network.  This saves bandwidth and reduces lag.
 
-# How to deploy
+## Deploying
 To deploy to a roboRIO you need to have a network connection to the robot.
 
-Once you have created a pipeline in GRIP, save your project. Then, go to Tools > FRCDeploy.  Once there, enter your team number or the IP address of the device you want to deploy to. After hitting the deploy button a "Start/Stop" button will appear in the top right of the left screen. Clicking on that button will run the command remotely to start GRIP.
+Once you have created a pipeline in GRIP, go to Tools > Settings and enter your team number.  The rest of the fields can usually be left unchanged, as long as mDNS is working.  This setting is saved in your project file, so you shouldn't need to do this again unless you make a new project.
 
-You should see a bunch of log text appear in the top left pane. Eventually you will receive a success message and GRIP will be running.
+![settings](https://cloud.githubusercontent.com/assets/3964980/12528778/2bb8c13c-c170-11e5-98b4-aed6a675536c.png)
+
+Next, when you want to test your changes on the roboRIO, go to Tools > Deploy and click the "Deploy" button.  You can manually override the deploy settings with this dialog, but you probably won't have to if you're deploying to a roboRIO.
+
+![deploy](https://cloud.githubusercontent.com/assets/3964980/12528885/e20bd714-c173-11e5-9266-5eeab0ac5d61.png)
+
+You should see a bunch of log text appear in the console. Eventually you will receive a success message and GRIP will be running.  GRIP will keep running on the roboRIO until you either close GRIP on your machine or click the "Stop" button.
+
+## Previewing NetworkTables values
+
+After you've deployed your project, you probably want to see what values are going into NetworkTables.  You can do this with OutlineViewer, which is included with the WPI Eclipse plugins.  You can run OutlineViewer from Eclipse.
+
+![eclipse](https://cloud.githubusercontent.com/assets/3964980/12528906/8ded13f4-c174-11e5-916c-660a5d309808.png)
+
+OutlineViewer can run as either a NetworkTables client or server.
+
+- If you're running GRIP on a roboRIO, run NetworkTables in client mode with the address "roboRIO-xxxx-frc.local"" (where xxxx is your team number)
+- If you're running GRIP locally, run NetworkTables in server mode, and set your NetworkTables Server in the GRIP settings to "localhost"
+
+You should see any values published to NetworkTables, including values from GRIP.
+
+![outlineviewer](https://cloud.githubusercontent.com/assets/3964980/12528974/6910cf1a-c176-11e5-951b-a90c719e506e.png)
 
 ## Common Problems
 
 **Windows:** MDNS Support is not included with Windows 7 or earlier. You will need to have the WPILib developer tools installed and working in order to deploy to your robot if you want to use the mDNS name (eg. `roboRIO-190-frc.local` instead of `10.1.90.1`).  Keep in mind that the IP address may be different when using USB or link local, so mDNS is useful to have enabled.
-
