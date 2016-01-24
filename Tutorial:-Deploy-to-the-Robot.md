@@ -15,7 +15,7 @@ You should see a bunch of log text appear in the console. Eventually you will re
 
 ## Previewing NetworkTables values
 
-After you've deployed your project, you probably want to see what values are going into NetworkTables.  You can do this with OutlineViewer, which is included with the WPI Eclipse plugins.  You can run OutlineViewer from Eclipse.
+You're probably gonna want to see what values are going into NetworkTables for debugging purposes.  You can do this with OutlineViewer, which is included with the WPI Eclipse plugins.
 
 ![eclipse](https://cloud.githubusercontent.com/assets/3964980/12528906/8ded13f4-c174-11e5-916c-660a5d309808.png)
 
