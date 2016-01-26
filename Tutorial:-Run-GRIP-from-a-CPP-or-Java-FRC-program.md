@@ -51,8 +51,6 @@ If your robot program is written in C++, you still must have the JRE (Java Runti
 #include <stdio.h>
 #include "WPILib.h"
 
-auto grip = NetworkTable::GetTable("grip");
-
 class MyRobot: public IterativeRobot {
 
 	const char *JAVA = "/usr/local/frc/JRE/bin/java";
@@ -70,6 +68,8 @@ public:
 	}
 
 	void AutonomousPeriodic() override {
+		auto grip = NetworkTable::GetTable("grip");
+
 		/* Get published values from GRIP using NetworkTables */
 		auto areas = grip->GetNumberArray("targets/area", llvm::ArrayRef<double>());
 
