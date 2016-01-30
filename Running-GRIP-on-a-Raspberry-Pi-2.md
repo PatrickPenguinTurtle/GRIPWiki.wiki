@@ -121,12 +121,13 @@ Edit this file or make different versions of this file which configure mjpg-stre
 * Open `/home/pi/vision/start_vision.sh`
 * Paste in the following
 
-       # Start mjpg stream
-       /home/pi/vision/start_mjpg_streamer.sh
-       pause 5s
+
+        # Start mjpg stream
+        /home/pi/vision/start_mjpg_streamer.sh
+        pause 5s
        
-       # Start GRIP after the stream has had time to start up
-       /home/pi/vision/start_grip.sh
+        # Start GRIP after the stream has had time to start up
+        /home/pi/vision/start_grip.sh
        
 * Make the script executable `chmod +x /home/pi/vision/start_vision.sh`
 * The script can be run with `/home/pi/vision/start_vision.sh`, or remotely from a computer or RoboRIO using ssh with `ssh pi@<pi-address> -c "/home/pi/vision/start_vision.sh`
