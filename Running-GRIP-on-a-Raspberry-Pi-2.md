@@ -15,7 +15,7 @@ Download [core-1.1.1-all.jar](https://www.dropbox.com/s/ikgvxp8sjesp7xd/core-1.1
 Make sure you replace the `core-<version>-all.jar` file and change the name to match. This is the file that GRIP deploys to your device.
 
 ## External Dependencies
-Download [libntcore.so](https://www.dropbox.com/s/2potc32v07pmki8/libntcore.so?dl=0) and [libstdc++.so.6] to your downloads folder (https://www.dropbox.com/s/k0r8lf501kyqh3g/libstdc%2B%2B.so.6?dl=0)
+Download [libntcore.so](https://www.dropbox.com/s/2potc32v07pmki8/libntcore.so?dl=0) and [libstdc++.so.6](https://www.dropbox.com/s/k0r8lf501kyqh3g/libstdc%2B%2B.so.6?dl=0) to your downloads folder 
 You are going to have to manually upload these to your Raspberry Pi
 
 # Setting up the Pi
