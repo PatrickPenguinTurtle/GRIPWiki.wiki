@@ -8,11 +8,13 @@ The current GRIP release (1.1.1) does not run on arm-hardfp ([hard floating poin
 
 ## Grip Core
 Download [core-1.1.1-all.jar](https://www.dropbox.com/s/ikgvxp8sjesp7xd/core-1.1.1-all.jar?dl=0)
-* On Windows, move it to `C:\Users\<Your Username>\AppData\Local\GRIP\app\`
+* On Windows, move it to `C:\Users\<Your Username>\AppData\Local\GRIP\app\` 
 * On OS X, move it to wherever GRIP is installed /app
 * On Linux, move it to `/opt/GRIP/app`
 
 Make sure you replace the `core-<version>-all.jar` file and change the name to match. This is the file that GRIP deploys to your device.
+
+![core_install](https://cloud.githubusercontent.com/assets/2983879/12694107/d58092b0-c6ef-11e5-81d3-e901cc0ac21d.JPG)
 
 ## External Dependencies
 Download [libntcore.so](https://www.dropbox.com/s/2potc32v07pmki8/libntcore.so?dl=0) and [libstdc++.so.6](https://www.dropbox.com/s/k0r8lf501kyqh3g/libstdc%2B%2B.so.6?dl=0) to your downloads folder 
@@ -25,10 +27,14 @@ The following steps have been tested on a Raspberry Pi 2 B+ running [Raspbian Je
 To start you must image your Raspberry Pi and determine its network address. The address used henceforth will be `<pi-address>`. This may possibly refer to the Pi's static IPv4 address (likely `10.<TEAM>.<NUMBER>.*`) or its hostname (`raspberrypi.local` by default) depending on how it was set up. The username used henceforth will be the Raspberry Pi's default: `pi`. However, you can change this to any username on the pi you want.
 To be able to deploy to and use the Pi you must be able to open an SSH session from your computer. ([Tutorial](https://www.raspberrypi.org/documentation/remote-access/ssh/))
 
+![putty](https://cloud.githubusercontent.com/assets/2983879/12694110/d583269c-c6ef-11e5-87b3-85eed5205cf8.JPG)
+
 ### Setting up your environment
 * Open up an ssh session with your pi.
 * Enter `$ mkdir vision` and then `$ mkdir vision/grip`. These are the directories you will be deploying GRIP to as well as storing related vision configuration files
 * Close the ssh session
+
+![environment](https://cloud.githubusercontent.com/assets/2983879/12694111/d5832f3e-c6ef-11e5-8481-dc54a7551cf6.JPG)
 
 ### Uploading libntcore and libstdc++
 The next step is to upload the shared libraries needed by GRIP to the Pi
@@ -43,10 +49,14 @@ Now it's time to deploy your GRIP project
 * Fill out your raspberry pi's information. It doesn't really matter what is put in for the JRE directory because GRIP will not be able to be remotely run by the UI, as it needs to be run with a special command
 * From the deploy window, click deploy. Once it's finished deploying just hit stop as GRIP will fail to run properly due to library issues.
 
+![settings](https://cloud.githubusercontent.com/assets/2983879/12694109/d582ab86-c6ef-11e5-908b-a52633591bde.JPG)
+
 ### Running GRIP
 Now to run GRIP on the Pi
 * Open an ssh session with the Pi
 * Enter `$ env LD_LIBRARY_PATH=/home/pi/vision/grip:LD_LIBRARY_PATH java -jar /home/pi/vision/grip/grip.jar /home/pi/vision/grip/project.grip` This should run your grip program
+
+![images](https://cloud.githubusercontent.com/assets/2983879/12694112/d584745c-c6ef-11e5-8a28-8fd6e715f6de.JPG)
 
 **USB Camera Sources will fail and cause GRIP to crash currently, see below for a useful workaround. IP Camera Sources work fine**
 
@@ -67,11 +77,15 @@ As mentioned, USB Camera Sources don't work with GRIP on the Pi at this time. On
 * Build mpjg-streamer `$ make clean all`
 * Install mpjg-streamer `$ sudo make install`
 
+![mjpg_stream_install](https://cloud.githubusercontent.com/assets/2983879/12694108/d5828f70-c6ef-11e5-81c8-8e82ad593149.JPG)
+
 ### Using mjpg-streamer with a USB Camera
 mjpg-streamer comes with a lot of examples on how to use it. To use it to stream a USB Camera,
 * Plug in the camera
 * Verify which device it is by running `ls /dev/` before and after plugging it in. It should be the device which appears after plugging it in, most likely `/dev/video0`, or possibly a higher number if it isn't the only camera device
 * Run mjpg-streamer `mjpg_streamer -o "output_http.so -w ./www -p 1180" -i "input_uvc.so -f 15 -r 640x480 -y -n" This should start streaming your USB camera at `http://<pi-address>:1180/?action=stream` Which be able to be viewed by entering that URL into a browser. You should also be able to view the stream with the Simple Camera widget in Smart Dashboard, as well as an IP camera source in GRIP. Input settings (settings after -i) can be modified to stream in different frame rates and resolutions. Output settings (settings after -o) can be modified to stream it over different ports (see [section 4.10](https://firstfrc.blob.core.windows.net/frc2016manuals/GameManual/FRC-2016-game-manual-04.pdf) of the game manual for more information on which ports to use). 
+
+![usb_cam](https://cloud.githubusercontent.com/assets/2983879/12694113/d588f75c-c6ef-11e5-9609-1f711635ac56.JPG)
 
 ### Using mjpg-streamer with a Raspberry Pi Camera
 * Hook up the camera
@@ -107,12 +121,12 @@ Edit this file or make different versions of this file which configure mjpg-stre
 * Open `/home/pi/vision/start_vision.sh`
 * Paste in the following
 
-        # Start mjpg stream
-        /home/pi/vision/start_mjpg_streamer.sh
-        pause 5s
-        
-        # Start GRIP after the stream has had time to start up
-        /home/pi/vision/start_grip.sh
+       # Start mjpg stream
+       /home/pi/vision/start_mjpg_streamer.sh
+       pause 5s
+       
+       # Start GRIP after the stream has had time to start up
+       /home/pi/vision/start_grip.sh
        
 * Make the script executable `chmod +x /home/pi/vision/start_vision.sh`
 * The script can be run with `/home/pi/vision/start_vision.sh`, or remotely from a computer or RoboRIO using ssh with `ssh pi@<pi-address> -c "/home/pi/vision/start_vision.sh`
