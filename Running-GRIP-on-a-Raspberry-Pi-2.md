@@ -9,7 +9,7 @@ The current GRIP release (1.1.1) does not run on arm-hardfp ([hard floating poin
 ## Grip Core
 Download [core-1.1.1-all.jar](https://www.dropbox.com/s/ikgvxp8sjesp7xd/core-1.1.1-all.jar?dl=0)
 * On Windows, move it to `C:\Users\<Your Username>\AppData\Local\GRIP\app\` 
-* On OS X, move it to wherever GRIP is installed /app
+* On OS X, move it to the GRIP.app folder ![OS_X_GRIP](https://dl.dropboxusercontent.com/s/vw26o4rl9zdcmt6/Screenshot%202016-01-31%2013.50.48.png)
 * On Linux, move it to `/opt/GRIP/app`
 
 Make sure you replace the `core-<version>-all.jar` file and change the name to match. This is the file that GRIP deploys to your device.
