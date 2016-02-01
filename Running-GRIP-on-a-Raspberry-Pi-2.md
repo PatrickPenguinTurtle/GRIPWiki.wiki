@@ -74,8 +74,9 @@ As mentioned, USB Camera Sources don't work with GRIP on the Pi at this time. On
 ## Installing mjpg-streamer
 [This fork of mjpg streamer](https://github.com/jacksonliam/mjpg-streamer) does everything we need. It can stream USB input or Raspberry Pi camera input (or both) on any port with many different configurations. The Pi will need to be connected to the internet in order to install these programs.
 
-* Update your package index `$ sudo apt-get update`
-* Install git `$ sudo apt-get install git`
+* Install git `$ sudo apt-get update && sudo apt-get install git`
+* Install cmake `$ sudo apt-get update && sudo apt-get install cmake`
+* Install libjpeg8-dev `$ sudo apt-get update && sudo apt-get install libjpeg8-dev`
 * Navigate to your `vision` directory `$ cd vision`
 * Clone mjpg-streamer `$ git clone https://github.com/jacksonliam/mjpg-streamer.git`
 * `$ cd mjpg-streamer/mjpg-streamer-experimental`
