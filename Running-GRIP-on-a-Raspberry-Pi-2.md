@@ -56,13 +56,12 @@ Now it's time to deploy your GRIP project
 * From the deploy window, click deploy. Once it's finished deploying just hit stop as GRIP will fail to run properly due to library issues.
 
 ![settings](https://cloud.githubusercontent.com/assets/2983879/12694109/d582ab86-c6ef-11e5-908b-a52633591bde.JPG)
+![images](https://cloud.githubusercontent.com/assets/2983879/12694112/d584745c-c6ef-11e5-8a28-8fd6e715f6de.JPG)
 
 ### Running GRIP
 Now to run GRIP on the Pi
 * Open an ssh session with the Pi
 * Enter `$ env LD_LIBRARY_PATH=/home/pi/vision/grip:LD_LIBRARY_PATH java -jar /home/pi/vision/grip/grip.jar /home/pi/vision/grip/project.grip` This should run your grip program
-
-![images](https://cloud.githubusercontent.com/assets/2983879/12694112/d584745c-c6ef-11e5-8a28-8fd6e715f6de.JPG)
 
 **USB Camera Sources will fail and cause GRIP to crash currently, see below for a useful workaround. IP Camera Sources work fine**
 
