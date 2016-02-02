@@ -38,6 +38,7 @@ To be able to deploy to and use the Pi you must be able to open an SSH session f
 ### Setting up your environment
 * Open up an ssh session with your pi.
 * Enter `$ mkdir vision` and then `$ mkdir vision/grip`. These are the directories you will be deploying GRIP to as well as storing related vision configuration files
+* Ensure java8 is installed `sudo apt-get update && sudo apt-get install oracle-java8-jdk`
 * Close the ssh session
 
 ![environment](https://cloud.githubusercontent.com/assets/2983879/12694111/d5832f3e-c6ef-11e5-8481-dc54a7551cf6.JPG)
