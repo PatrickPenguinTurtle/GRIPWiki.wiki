@@ -16,16 +16,13 @@ import edu.wpi.first.wpilibj.networktables.NetworkTable;
 
 public class MyRobot extends IterativeRobot {
 
-	private final static String GRIP_CMD =
-		"/usr/local/frc/JRE/bin/java -jar /home/lvuser/grip.jar /home/lvuser/project.grip";
-
 	private final NetworkTable grip = NetworkTable.getTable("grip");
 
 	@Override
 	public void robotInit() {
 		/* Run GRIP in a new process */
 		try {
-			new ProcessBuilder(GRIP_CMD).inheritIO().start();
+			new ProcessBuilder("/home/lvuser/grip").inheritIO().start();
 		} catch (IOException e) {
 			e.printStackTrace();
 		}
@@ -52,17 +49,11 @@ If your robot program is written in C++, you still must have the JRE (Java Runti
 
 class MyRobot: public IterativeRobot {
 
-	const char *JAVA = "/usr/local/frc/JRE/bin/java";
-	char *GRIP_ARGS[5] = { "java", "-jar", "/home/lvuser/grip.jar",
-			"/home/lvuser/project.grip", NULL };
-
 public:
 	void RobotInit() override {
 		/* Run GRIP in a new process */
 		if (fork() == 0) {
-			if (execv(JAVA, GRIP_ARGS) == -1) {
-				perror("Error running GRIP");
-			}
+			system("/home/lvuser/grip &");
 		}
 	}
 
