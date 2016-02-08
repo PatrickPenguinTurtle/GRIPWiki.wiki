@@ -13,7 +13,7 @@ The two choices which are likely to be most popular are the [Jetson TK1](http://
 The current GRIP release (1.1.1) does not run on arm-hardfp ([hard floating point. The RoboRIO uses soft floating point](https://stackoverflow.com/questions/3321468/whats-the-difference-between-hard-and-soft-floating-point-numbers)), however users [multiplemonomials](https://github.com/multiplemonomials) and [ThadHouse](https://github.com/ThadHouse) have built GRIP its dependencies to use on hardfp arm devices.
 
 ## Grip Core
-Download [core-1.1.1-all.jar](https://www.dropbox.com/s/ikgvxp8sjesp7xd/core-1.1.1-all.jar?dl=0)
+Download [core-1.2.0-5-g3a658db-all.jar](https://www.dropbox.com/s/wu467gtx7wmrny0/core-1.2.0-5-g3a658db-all.jar?dl=0)
 * On Windows, move it to `C:\Users\<Your Username>\AppData\Local\GRIP\app\` 
 * On OS X, move it to the GRIP.app folder ![OS_X_GRIP](https://dl.dropboxusercontent.com/s/vw26o4rl9zdcmt6/Screenshot%202016-01-31%2013.50.48.png)
 * On Linux, move it to `/opt/GRIP/app`
