@@ -74,4 +74,19 @@ START_ROBOT_CLASS(MyRobot)
 
 ## LabVIEW
 
-GRIP communicates through NetworkTables, so it should be possible for it to work with LabVIEW-based robot programs.  If you can get this to work, [let us know](https://gitter.im/WPIRoboticsProjects/GRIP?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) so we can update the documentation!
+GRIP will publish its data to the network table hosted by the RoboRIO Network Table server under /GRIP/. To access the variables, use the "NT Read Numeric Array.vi" under WPI Robotics Library > Dashboard > Read Value. 
+
+![NT Read.vi](https://raw.githubusercontent.com/GarnetSquardon4901/GRIP-using-LabVIEW/master/images/LabVIEW_NT_Read.png)
+
+The Read Value can be changed to Read Numeric Array once placed on the block diagram. On the GRIP GUI, find the name of the variable you want to read. Since the other tutorials use Publish ContoursReport, here's an example of how to use it.
+
+In my GRIP configuration, I left my subtable name the default name, "myContoursReport", as can be seen below.
+
+![GRIP Contours Screenshot](https://raw.githubusercontent.com/GarnetSquardon4901/GRIP-using-LabVIEW/master/images/GRIP_Contours_Report.png)
+
+Using that subtable name, you can build a path string in LabVIEW. In order to build up the contours report as an array of contour report objects, you'll need to package it into a [contour report cluster](https://github.com/GarnetSquardon4901/GRIP-using-LabVIEW/raw/master/GRIP%20Contours%20Report.ctl) as shown below.
+
+![LabVIEW Code Screenshot](https://raw.githubusercontent.com/GarnetSquardon4901/GRIP-using-LabVIEW/master/images/LabVIEW_Code.png) 
+
+
+
