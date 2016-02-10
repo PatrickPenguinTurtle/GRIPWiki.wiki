@@ -74,19 +74,16 @@ START_ROBOT_CLASS(MyRobot)
 
 ## LabVIEW
 
-GRIP will publish its data to the network table hosted by the RoboRIO Network Table server under /GRIP/. To access the variables, use the "NT Read Numeric Array.vi" under WPI Robotics Library > Dashboard > Read Value. 
+GRIP will publish its data to the network table hosted by the RoboRIO Network Table server under /GRIP/. On the GRIP GUI, find the name of the variable you want to read. Since the other tutorials use Publish ContoursReport, here's an example of how to use it.
 
-![NT Read.vi](https://raw.githubusercontent.com/GarnetSquardon4901/GRIP-using-LabVIEW/master/images/LabVIEW_NT_Read.png)
+![GRIP Contours Screenshot](https://cloud.githubusercontent.com/assets/1508222/12949047/e3e4ade0-cfd3-11e5-83d4-f66a28947d35.png)
 
-The Read Value can be changed to Read Numeric Array once placed on the block diagram. On the GRIP GUI, find the name of the variable you want to read. Since the other tutorials use Publish ContoursReport, here's an example of how to use it.
+To access the variables, use the "NT Read Numeric Array.vi" under WPI Robotics Library > Dashboard > Read Value. 
 
-In my GRIP configuration, I left my subtable name the default name, "myContoursReport", as can be seen below.
+![NT Read.vi](https://cloud.githubusercontent.com/assets/1508222/12949049/e421926e-cfd3-11e5-8264-add54bfa2037.png)
 
-![GRIP Contours Screenshot](https://raw.githubusercontent.com/GarnetSquardon4901/GRIP-using-LabVIEW/master/images/GRIP_Contours_Report.png)
+The Read Value can be changed to Read Numeric Array once placed on the block diagram. In the previous GRIP Publish ContoursReport pane, the subtable name was left to the default name, "myContoursReport".
 
-Using that subtable name, you can build a path string in LabVIEW. In order to build up the contours report as an array of contour report objects, you'll need to package it into a [contour report cluster](https://github.com/GarnetSquardon4901/GRIP-using-LabVIEW/raw/master/GRIP%20Contours%20Report.ctl) as shown below.
+Using that subtable name, you can build a path string in LabVIEW. In order to build up the contours report as an array of contour report objects, you'll need to package it into a [contour report cluster](https://github.com/WPIRoboticsProjects/GRIP/files/124833/Get.GRIP.Data.zip) as shown below.
 
-![LabVIEW Code Screenshot](https://raw.githubusercontent.com/GarnetSquardon4901/GRIP-using-LabVIEW/master/images/LabVIEW_Code.png) 
-
-
-
+![LabVIEW Code Screenshot](https://cloud.githubusercontent.com/assets/1508222/12949048/e4028248-cfd3-11e5-80d5-6dd6456dd464.png)
