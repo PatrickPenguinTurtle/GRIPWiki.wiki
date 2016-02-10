@@ -20,3 +20,8 @@ After it finishies installing, create a new workspace in Eclipse **seperate from
 # Importing the GRIP Gradle Project
 
 Go to `File > Import...` and choose `Gradle > Gradle Project`. Enter the folder in which you cloned the GRIP source and click `Build Model`. After it completes, select all the projects to import them.
+
+# Running GRIP
+
+Ignore all the errors listed under "Problems" that will appear the first time. Right click the GRIP project and select `Run as > Gradle Build...` with the ellipsis after it. In the dialog box that appears, type in `:ui:run` and build the project. During the build process, it will need to download dependencies, so **you will need an active internet connection to build the first time.**
+After the build completes, the GRIP window should appear.
