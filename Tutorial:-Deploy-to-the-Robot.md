@@ -34,6 +34,6 @@ You should see any values published to NetworkTables, including values from GRIP
 
 **main class "null":** When using v1.2.0 to deploy a project made in v1.1.1, you may get a `Could not find main class "null"` error.  This is because v1.2.0 adds the option to specify JVM arguments when deploying, but projects made before v1.2.0 don't have the default options stored.
 
-To fix this, set the Deploy JVM Options to `-Xmx50m -XX:-OmitStackTraceInFastThrow -XX:+HeapDumpOnOutOfMemoryError`.
+To fix this, set **Deploy JVM Options** to `-Xmx50m -XX:-OmitStackTraceInFastThrow -XX:+HeapDumpOnOutOfMemoryError`.
 
 The next release of GRIP will automatically "upgrade" old project settings with new defaults to avoid this issue.
