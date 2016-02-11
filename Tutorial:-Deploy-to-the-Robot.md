@@ -30,9 +30,11 @@ You should see any values published to NetworkTables, including values from GRIP
 
 ## Common Problems
 
-**Windows:** MDNS Support is not included with Windows 7 or earlier. You will need to have the WPILib developer tools installed and working in order to deploy to your robot if you want to use the mDNS name (eg. `roboRIO-190-frc.local` instead of `10.1.90.1`).  Keep in mind that the IP address may be different when using USB or link local, so mDNS is useful to have enabled.
+### Windows 7
+MDNS Support is not included with Windows 7 or earlier. You will need to have the WPILib developer tools installed and working in order to deploy to your robot if you want to use the mDNS name (eg. `roboRIO-190-frc.local` instead of `10.1.90.1`).  Keep in mind that the IP address may be different when using USB or link local, so mDNS is useful to have enabled.
 
-**main class "null":** When using v1.2.0 to deploy a project made in v1.1.1, you may get a `Could not find main class "null"` error.  This is because v1.2.0 adds the option to specify JVM arguments when deploying, but projects made before v1.2.0 don't have the default options stored.
+### Could not find main class "null"
+When using v1.2.0 to deploy a project made in v1.1.1, you may get a `Could not find main class "null"` error.  This is because v1.2.0 adds the option to specify JVM arguments when deploying, but projects made before v1.2.0 don't have the default options stored.
 
 To fix this, set **Deploy JVM Options** to `-Xmx50m -XX:-OmitStackTraceInFastThrow -XX:+HeapDumpOnOutOfMemoryError`.
 
