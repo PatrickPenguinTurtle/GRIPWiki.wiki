@@ -4,6 +4,8 @@ This is community led and not officially supported by the [@WPIRoboticsProjects/
 If you have issues please direct them into this issue [#366](https://github.com/WPIRoboticsProjects/GRIP/issues/366) or chat with us in the [Gitter Chat](https://gitter.im/WPIRoboticsProjects/GRIP). Mention [@EdWard680](https://github.com/EdWard680) to get his attention and he may be able to help you out.<br>
 Please chat with one of us **before** opening a new issue with running on a PI.
 
+### Note
+All files (updated versions of things) will be uploaded to [this folder in dropbox](https://www.dropbox.com/sh/ixbcshu9astnfzj/AACRaa60bwZnwrTPhXUzjss3a?dl=0)
 # Motivation
 Running GRIP on a coprocessor on board the robot is a great way to fully utilize GRIP. Running intensive vision processing algorithms on the RoboRIO alongside the robot code runs the risk of starving both programs of CPU resources, resulting in latency on both devices. Running on the driver station is simple and fixes this issue, but it requires that you stream the video you wish to process by radio which can introduce latency and bandwidth concerns. By running on a coprocessor you get the best of both worlds, with the added bonus of being able to drive the robot using any computer that has a driver station on it, as opposed to a driver station and your GRIP install/config
 
