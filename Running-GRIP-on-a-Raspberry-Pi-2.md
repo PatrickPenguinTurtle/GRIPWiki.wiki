@@ -98,7 +98,7 @@ mjpg-streamer comes with a lot of examples on how to use it. To use it to stream
 
 ### Using mjpg-streamer with a Raspberry Pi Camera
 * Hook up the camera
-* Run mjpg-streamer `env LD_LIBRARY_PATH=/usr/local/lib:LD_LIBRARY_PATH mjpg_streamer -o "output_http.so -w ./www -p 1180" -i "input_raspicam.so -fps 15 -r 640x480". Note that the options which need to be specified for the raspberry pi input are slightly different than that of the USB camera input. To see all the options for a particular input or output, run (for example) `mjpg-streamer -i "input_raspicam.so --help"
+* Run mjpg-streamer `env LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH mjpg_streamer -o "output_http.so -w ./www -p 1180" -i "input_raspicam.so -fps 15 -r 640x480". Note that the options which need to be specified for the raspberry pi input are slightly different than that of the USB camera input. To see all the options for a particular input or output, run (for example) `mjpg-streamer -i "input_raspicam.so --help"
 
 # Writing Helper Scripts
 With all these programs running with long, weird commands on the Pi, it'd be nice to have some scripts which can just be simply run in order to have the programs started up for us.
@@ -119,7 +119,7 @@ With all these programs running with long, weird commands on the Pi, it'd be nic
 * Paste in the following
 
         # Start mjpg-streamer
-        env LD_LIBRARY_PATH=/usr/local/lib:LD_LIBRARY_PATH mjpg_streamer -o "output_http.so -w ./www -p 1180" -i "input_uvc.so -f 15 -r 640x480 -y -n" &
+        env LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH mjpg_streamer -o "output_http.so -w ./www -p 1180" -i "input_uvc.so -f 15 -r 640x480 -y -n" &
 
 Edit this file or make different versions of this file which configure mjpg-streamer to exactly what you would like
 * Save and Exit the text editor
