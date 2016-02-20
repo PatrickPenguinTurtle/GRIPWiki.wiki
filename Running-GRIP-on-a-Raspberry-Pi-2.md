@@ -108,7 +108,7 @@ With all these programs running with long, weird commands on the Pi, it'd be nic
 * Paste in the following
 
         # Start processing
-        env LD_LIBRARY_PATH=/home/pi/vision/grip:LD_LIBRARY_PATH java -jar /home/pi/vision/grip/grip.jar /home/pi/code/grip/project.grip &
+        env LD_LIBRARY_PATH=/home/pi/vision/grip:$LD_LIBRARY_PATH java -jar /home/pi/vision/grip/grip.jar /home/pi/code/grip/project.grip &
 
 * Save and Exit the text editor
 * Make the script executable `chmod +x /home/pi/vision/start_grip.sh`
