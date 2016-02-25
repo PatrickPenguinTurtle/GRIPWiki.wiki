@@ -24,3 +24,10 @@ You are done setting up the development environment and can start developing.
 ### UnsatisfiedLinkError
 
 The opencv library for linux requires gcc version 4.8 or higher in order for `GOMP_4.0` to be present. Check the version of gcc you have installed using gcc -v and update if necessary. 
+
+### Ubuntu: Network Tables throws a bunch of exceptions
+
+This is caused because `GLIBCXX_3.4.20` isn't found which causes a bunch of exceptions during dependency injection linking.
+
+This is usually because you have an old version of GCC installed.
+Basically, follow this [Ask Ubuntu](http://askubuntu.com/questions/575505/glibcxx-3-4-20-not-found-how-to-fix-this-error/582910#582910) post and it should solve your problems 
