@@ -54,6 +54,7 @@ The next step is to upload the shared libraries needed by GRIP to the Pi
 
 ## Deploying GRIP
 Now it's time to deploy your GRIP project
+* Use "Add IP Camera" when setting up the GRIP pipeline. The URL is http://raspberrypi.local:1180/?action=stream
 * From the GRIP UI, click deploy or open the project settings
 * Fill out your raspberry pi's information. It doesn't really matter what is put in for the JRE directory because GRIP will not be able to be remotely run by the UI, as it needs to be run with a special command
 * From the deploy window, click deploy. Once it's finished deploying just hit stop as GRIP will fail to run properly due to library issues.
