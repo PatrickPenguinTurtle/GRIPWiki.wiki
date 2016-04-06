@@ -29,5 +29,7 @@ Ignore all the errors listed under "Problems" that will appear the first time. R
 
 ![Running](https://cloud.githubusercontent.com/assets/14067959/12965781/cebe6548-d00d-11e5-845b-fe33fb576f7f.PNG)
 
-During the build process, it will need to download dependencies, so **you will need an active internet connection to build the first time.**
+During the build process, it will need to download dependencies, so **you will need an active internet connection to build GRIP.**
 After the build completes, the GRIP window should appear.
+
+To build an executable that does not need internet, use `:ui:installDist`. Afterwards, navigate to `ui/build/install/ui/bin` and run the script in the folder. It can be helpful to run this inside a terminal to see error messages in case something happens.
