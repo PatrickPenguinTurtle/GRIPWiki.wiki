@@ -34,7 +34,12 @@ We want GRIP to operate smoothly on Windows, Mac, AND Linux machines, as well as
 We believe you should never have to trade adequate performance for ease of use!
 
 
+## Design Overview
+Below is a 1.5 hour long video explaining how GRIP works under the hood and how the source code is structured.
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9V7T5YxzBz0/0.jpg)](https://www.youtube.com/watch?v=9V7T5YxzBz0)
 
 
+
+## Get in touch with us!
 If you have any suggestions to help us in these goals, you can contact us by gitter <https://gitter.im/WPIRoboticsProjects/GRIP>
 
