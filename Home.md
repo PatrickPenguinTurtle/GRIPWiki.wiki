@@ -36,6 +36,7 @@ We believe you should never have to trade adequate performance for ease of use!
 
 ## Design Overview
 Below is a 1.5 hour long video explaining how GRIP works under the hood and how the source code is structured.
+
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9V7T5YxzBz0/0.jpg)](https://www.youtube.com/watch?v=9V7T5YxzBz0)
 
 
