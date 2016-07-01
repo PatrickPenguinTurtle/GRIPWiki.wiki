@@ -9,6 +9,14 @@ GRIP is able to be controlled remotely through a simple HTTP API that allows rem
 The server defaults to use the TCP port 8080. This can be changed in the settings dialog.
 
 ---
+## How to use
+
+### Connecting
+
+If GRIP is run a RoboRIO, the HTTP API will be available at `roborio-TEAM-frc.local:PORT/GRIP/`, where `TEAM` is your FRC team number and `PORT` is the port set in the settings dialog, or 8080 if not set. (If your team uses static IP addresses instead of mDNS, it will normally be at `10.TE.AM.2:PORT/GRIP/`)
+
+If connecting from the machine that GRIP is running on, the host is simply `localhost` or `127.0.0.1`.
+
 ### Uploading pipelines
 
 *Note: This only works when GRIP is running in headless mode.*
@@ -24,7 +32,6 @@ HTTP request format:
 |  Data      | Text content of the GRIP save file |
 |  Path      | /GRIP/upload/pipeline |
 
----
 ### Supplying images
 
 When adding an `HTTP Source` to a pipeline, the user is prompted with a dialog asking for the path that the image will be uploaded to. This path *must* start with `/GRIP/upload/image/`, but may define further collections e.g. `/GRIP/upload/image/stereo` to logically group inputs.
@@ -47,7 +54,6 @@ Example paths:
 - `/GRIP/upload/image/stereo/left`
 - `/GRIP/upload/image/stereo/right`
 
----
 ### Retrieving data
 
 Data is published in JSON format to `/GRIP/data`. A request to the base URL `/GRIP/data` will have a response for all data published with an `HTTP Publish X` operation. For example, if a `ContoursReport` is published with the name `myContoursReport` and a `LinesReport` is published with the name `myLinesReport`, the response will look something like
