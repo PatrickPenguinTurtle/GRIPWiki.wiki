@@ -20,6 +20,12 @@ If you're interested in contributing to the development of GRIP, check out these
 
 You are done setting up the development environment and can start developing.
 
+# Checkstyle
+
+We use a slightly modified version of the [Google Styleguide](https://google.github.io/styleguide/javaguide.html).
+You can import the style guide into IntelliJ using a plugin like [this one](https://github.com/jshiell/checkstyle-idea).
+You're code will not be merged if you do not follow the style guide as the build will not pass the the check phase of gradle.
+
 ## Common Problems
 ### UnsatisfiedLinkError
 
